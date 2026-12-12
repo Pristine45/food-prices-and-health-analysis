@@ -1,6 +1,3 @@
-# food-prices-and-health-analysis
-
-
 # The Impact of Food Prices on Health
 
 ### A Comparative Food Security Analysis of Nigeria, Benin, Cameroon, Chad and Niger
